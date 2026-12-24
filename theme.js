@@ -1,0 +1,1 @@
+try{document.documentElement.dataset.theme=localStorage.dark12==='0'?'light':'dark'}catch(e){}
